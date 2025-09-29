@@ -1,0 +1,118 @@
+.manage-items-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: #111;
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* Form Styling */
+.add-item-form {
+  flex: 1;
+  background: #1c1c1c;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.add-item-form h2 {
+  margin-bottom: 15px;
+  color: #ffcc00;
+}
+
+.add-item-form input,
+.add-item-form select,
+.add-item-form button {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.add-item-form input,
+.add-item-form select {
+  background: #2b2b2b;
+  color: #fff;
+}
+
+.add-item-form input::placeholder {
+  color: #aaa;
+}
+
+.add-item-form button {
+  background: #00bcd4;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-item-form button:hover {
+  background: #0097a7;
+}
+
+/* Item List */
+.item-list {
+  flex: 2;
+  background: #1c1c1c;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.item-list h2 {
+  margin-bottom: 15px;
+  color: #00e5ff;
+}
+
+.item-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  background: #2b2b2b;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.item-card:hover {
+  transform: scale(1.02);
+  background: #333;
+}
+
+.item-card img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.item-card h3 {
+  margin: 0;
+  color: #00e5ff;
+}
+
+.item-card p {
+  margin: 4px 0;
+  color: #ddd;
+  font-size: 14px;
+}
+
+.item-card button {
+  margin-left: auto;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #e53935;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.item-card button:hover {
+  background: #c62828;
+}

@@ -1,0 +1,83 @@
+/* src/Components/CartItems/CartItems.css */
+.cart-items {
+  background: #151515;
+  padding: 14px;
+  border-radius: 10px;
+}
+
+.cart-items h4 {
+  color: #00d2ff;
+  margin-bottom: 10px;
+}
+
+.empty-cart {
+  color: #888;
+}
+
+.cart-item-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1f1f1f;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.cart-item-card .left {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-name {
+  color: #00e5ff;
+  font-weight: 700;
+}
+
+.cart-price {
+  color: #ccc;
+  margin-top: 4px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.qty-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #2a2a2a;
+  padding: 6px;
+  border-radius: 8px;
+}
+
+.qty-btn {
+  background: #333;
+  color: #fff;
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.qty {
+  min-width: 18px;
+  text-align: center;
+  color: #fff;
+  font-weight: 700;
+}
+
+.remove-btn {
+  background: #e74c3c;
+  border: none;
+  color: white;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
